@@ -6,4 +6,4 @@ Files:
 
 Pull Request Checklist:
 * [[Scraper Change checklist]]
-* [[Import New Term checkist]]
+* [[Import New Term checklist]]
