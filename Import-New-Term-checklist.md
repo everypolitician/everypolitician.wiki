@@ -16,7 +16,7 @@ Checklist to include on Pull Requests that are importing data for a new Term:
     * [ ] If any scrapers have moved, "Notes to Merger" includes reminder to delete the old scraper
 
 
-[1] The hemicycle or equivalent from the main page for the legislature. For example, for Croatia: 
+[1] The hemicycle or equivalent from the main page for the legislature. For example, for [the Croatian Parliament](https://en.wikipedia.org/wiki/Croatian_Parliament): 
 
 ![Hemicycle for Croatia](http://i.imgur.com/mP8z0RV.png)
 ----
