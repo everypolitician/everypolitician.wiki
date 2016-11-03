@@ -4,4 +4,5 @@ Files:
 * [[terms.csv]]
 
 Pull Request Checklist:
-* [[scraper change checklist]]
+* [[Scraper Change checklist]]
+* [[Import New Term checkist]]
