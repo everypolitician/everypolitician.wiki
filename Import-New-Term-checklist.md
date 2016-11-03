@@ -14,6 +14,8 @@
     * [ ] Screenshots added of party groupings on staged EP.org vs Wikipedia
     * [ ] "Notes to Reviewer" includes information on any non-trivial Reconciliation decisions
     * [ ] If any scrapers have moved, "Notes to Merger" includes reminder to delete the old scraper
+
+
 ----
 
 
