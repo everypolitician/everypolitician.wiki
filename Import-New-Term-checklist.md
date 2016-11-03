@@ -1,4 +1,4 @@
-Checklist to include on Pull Requests that are importing data for a new Term:
+[[Checklist|Pull Request Checklists]] to include on Pull Requests that are importing data for a new Term:
 
 * [ ] new term added to [[terms.csv]]
 * [ ] new term start date is correct, and source credited in commit message
