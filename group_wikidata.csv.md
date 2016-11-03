@@ -15,4 +15,4 @@ All groups represented in a legislature should have an entry here if they have W
 
 It *is* possible that multiple local IDs will map to the same Wikidata ID — we are not yet consolidating groups (https://github.com/everypolitician/everypolitician/issues/428). When we do this file will likely be a key part of that process. 
 
-*NOTE:* — after updating this file you will need to manually delete the Wikidata file generated from it (usually `sources/wikidata/groups.json` before doing a [[clean build]].
+*NOTE:* — after updating this file you will need to manually delete the Wikidata file generated from it (usually `sources/wikidata/groups.json`) before doing a [[clean build]].
