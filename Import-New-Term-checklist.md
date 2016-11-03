@@ -11,14 +11,9 @@
 * [ ] PR information set
     * [ ] PR title includes country + legislature name
     * [ ] PR is tagged "New term"
-    * [ ] Screenshots added of party groupings on staged EP.org vs Wikipedia[1]
+    * [ ] Screenshots added of party groupings on staged EP.org vs Wikipedia
     * [ ] "Notes to Reviewer" includes information on any non-trivial Reconciliation decisions
     * [ ] If any scrapers have moved, "Notes to Merger" includes reminder to delete the old scraper
-
-
-[1] The hemicycle or equivalent from the main page for the legislature. For example, for [the Croatian Parliament](https://en.wikipedia.org/wiki/Croatian_Parliament): 
-
-![Hemicycle for Croatia](http://i.imgur.com/mP8z0RV.png)
 ----
 
 
