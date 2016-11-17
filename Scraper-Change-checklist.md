@@ -1,24 +1,19 @@
 [[Checklist|Pull Request Checklists]] to include on Pull Requests on scrapers:
 
 ---
-
-* [ ] 1. scraper is on Morph.io under the "everypolitician-scrapers" group?
-* [ ] 2. scraper's GitHub "Website" link points at morph.io page?
-* [ ] 3. scraper is set to auto-run?
-* [ ] 4. scraper is configured for archiving?
-* [ ] 5. legislature has a scraper webhook set?
+* [ ] 1. We are using at least version 0.5 of scraped-page-archive-gem
+* [ ] 2. scraper uses scraped-page-archive gem directly or via a suitable strategy?
+* [ ] 3. MORPH_SCRAPER_CACHE_GITHUB_REPO_URL is configured?
+* [ ] 4. pages are being archived in new branch of correct scraper repo?
 
 ---
 
 Notes:
 
-1: If a scraper is not in the everypolitician-scrapers group yet we need to decide whether to move it or not. That will depend on a lot of different factors, including how likely it is that we would need to migrate data. If it's easy to move, we should do so (and explicitly note here that it was moved). If not, we can decide on a case by case basis whether it's worthwhile.
+1: versions before this were significantly slower, as we were recloning the repo on every request. So make sure we're using at least this version. (If required directly, then the Gemfile.lock should list a version number.)
 
-2: This should always be checked, and set if it's not already (or is set to the wrong location)
+2: if this is an "old-style" simple scraper where everything happens in `scraper.rb` itself, this will often simply be a matter of adding a `require 'scraped_page_archive/open-uri'` (and making sure it's not clashing with anything else, like `open-uri-cached`. If it's a "new-style" scraper using [ScrapedPage](https://github.com/everypolitician/scraped_page), then this will require configuring a suitable response strategy. The checklist should note which is happening.
 
-3: Not all scrapers need to auto-run, but we sometimes overlook configuring this for ones that should. If this is not set, and you're not sure whether it should be, ask. If you need someone else to set this (e.g. if the scraper isn't in a morph account you have permissions to set it on), you should reference the owner here to let them know they should set it.
+3: This will need to be set in the "secret environment variables" section of the Morph configuration. If you don't have permission to do that (e.g. the scraper is in someone's personal Morph account), you should ping the owner here to let them know to do this. If you have moved the scraped to a different morph account as part of this change, you should also let the owner of the old version know too, otherwise the version running in _their_ morph account will suddenly break once this is merged, as it won't have archiving configuration)
 
-4: Not all sources require this — e.g. if it's a site that already provides history (e.g. Wikipedia). But if you're working with a scraper for a site where we would lose data if pages disappear, you should probably be adding archiving first. 
-
-5:  This usually happens on Wikidata person-data scrapers, but not every legislature has one of those, so we should check that at least one source will trigger updates. A good check for this is whether the bot is opening PRs regularly (e.g. https://github.com/everypolitician/everypolitician-data/pulls?utf8=%E2%9C%93&q=Denmark%20is%3Apr%20author%3Aeverypoliticianbot%20). 
-
+4: When adding archiving you should do a dummy run locally to make sure everything is working fine, and you see data actually appearing in the archive. You don't need to run that to completion, especially for a scraper that will take a long time, but you should verify that at least one of each "type" of page you expect to see there gets archived (e.g. list page + individual member page).
