@@ -4,5 +4,6 @@ So we're trying to build up some simple checklists for common types of PRs, to m
 
 Current checklists:
 * [[Scraper Change checklist]]
+* [[Adding Archiving to Scraper checklist]]
 * [[Import New Term checklist]]
 * [[Gemfile checklist]]
