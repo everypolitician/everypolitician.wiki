@@ -2,7 +2,7 @@
 
 * [ ] all links are secure
 * [ ] links to Github use `github:` protocol, not simply `git:`
-* [ ] file passes Rubocop with our normal setup (in particular, single quotes rather than double; we can ignore "line too long" warnings)
+* [ ] formatting is consistent with our normal Rubocop setup (in particular, single quotes rather than double; we can ignore "line too long" warnings)
 
 
 ---
