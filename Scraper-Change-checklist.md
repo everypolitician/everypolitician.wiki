@@ -1,7 +1,7 @@
 [[Checklist|Pull Request Checklists]] to include on Pull Requests on scrapers:
 
 ---
-
+## [Scraper Change checklist](https://github.com/everypolitician/everypolitician/wiki/Scraper-Change-checklist)
 * [ ] 1. scraper is on Morph.io under the "everypolitician-scrapers" group?
 * [ ] 2. scraper's GitHub "Website" link points at morph.io page?
 * [ ] 3. scraper is set to auto-run?
