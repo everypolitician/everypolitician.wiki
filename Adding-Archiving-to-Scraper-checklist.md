@@ -3,6 +3,7 @@
 (NB this assumes that the [[Scraper Change checklist]] is already included).
 
 ---
+## [Adding Archiving to Scraper checklist](https://github.com/everypolitician/everypolitician/wiki/Adding-Archiving-to-Scraper-checklist)
 * [ ] 1. we are using at least version 0.5 of scraped-page-archive-gem?
 * [ ] 2. scraper uses scraped-page-archive gem directly or via a suitable strategy?
 * [ ] 3. MORPH_SCRAPER_CACHE_GITHUB_REPO_URL is configured?
