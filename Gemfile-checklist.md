@@ -1,5 +1,7 @@
 [[Checklist|Pull Request Checklists]] for any time you edit a Gemfile:
 
+---
+## [Gemfile checklist](https://github.com/everypolitician/everypolitician/wiki/Gemfile-checklist/)
 * [ ] 1. all links are secure
 * [ ] 2. links to Github use `github:` protocol, not simply `git:`
 * [ ] 3. formatting is consistent with our normal Rubocop setup
