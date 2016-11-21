@@ -15,4 +15,4 @@ Notes
 git_source(:github) { |repo_name| "https://github.com/#{repo_name}.git" }
 ```
 
-3: This doesn't mean that you need to actually *add* Rubocop to the project if it doesn't already have it for other reasons. Mostly this is just to ensure that we're consistent in things like single quotes vs double quotes — things that simply running `rubocop -a Gemfile` will clean up. It's OK to ignore "line too long" complaints here.
+3: This doesn't mean that you need to actually *add* Rubocop to the project if it doesn't already have it for other reasons, or to run it against other files if they're not being covered already for other reasons. Mostly this is just to ensure that we're consistent within the Gemfile around things like single quotes vs double quotes — things that simply running `rubocop -a Gemfile` will clean up. It's OK to ignore "line too long" complaints here. 
