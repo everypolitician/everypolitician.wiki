@@ -5,7 +5,7 @@
 * [ ] 1. scraper is on Morph.io under the "everypolitician-scrapers" group?
 * [ ] 2. scraper's GitHub "Website" link points at morph.io page?
 * [ ] 3. scraper is set to auto-run?
-* [ ] 4. scraper is configured for archiving?
+* [ ] 4. scraper is archiving?
 * [ ] 5. legislature has a scraper webhook set?
 
 ---
