@@ -1,11 +1,11 @@
-[[Checklist|Pull Request Checklists]] to include when adding the scraped-page-archive to a scraper:
+[[Checklist|Pull Request Checklists]] to include when adding the scraped_page_archive to a scraper:
 
 (NB this assumes that the [[Scraper Change checklist]] is already included).
 
 ---
 ## [Adding Archiving to Scraper checklist](https://github.com/everypolitician/everypolitician/wiki/Adding-Archiving-to-Scraper-checklist)
-* [ ] 1. we are using at least version 0.5 of scraped-page-archive-gem?
-* [ ] 2. scraper uses scraped-page-archive gem directly or via a suitable strategy?
+* [ ] 1. we are using at least version 0.5 of scraped_page_archive gem?
+* [ ] 2. scraper uses scraped_page_archive gem directly or via a suitable strategy?
 * [ ] 3. MORPH_SCRAPER_CACHE_GITHUB_REPO_URL is configured?
 * [ ] 4. pages are being archived in new branch of correct scraper repo?
 
